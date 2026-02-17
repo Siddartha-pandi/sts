@@ -1,0 +1,15 @@
+{
+    "python.analysis.extraPaths": [],
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        "editor.formatOnSave": true
+    },
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/build/Desktop_Qt_6_10_1-Debug",
+        "${workspaceFolder}/build/Desktop_Qt_6_10_1-Release",
+        "/home/siddartha/Qt/6.10.1/gcc_64/include",
+        "/home/siddartha/Qt/6.10.1/gcc_64/include/QtCore",
+        "/home/siddartha/Qt/6.10.1/gcc_64/include/QtGui",
+        "/home/siddartha/Qt/6.10.1/gcc_64/include/QtWidgets"
+    ]
+}

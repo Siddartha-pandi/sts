@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/build/Desktop_Qt_6_10_1-Debug",
+                "${workspaceFolder}/build/Desktop_Qt_6_10_1-Release",
+                "/home/siddartha/Qt/6.10.1/gcc_64/include",
+                "/home/siddartha/Qt/6.10.1/gcc_64/include/QtCore",
+                "/home/siddartha/Qt/6.10.1/gcc_64/include/QtGui",
+                "/home/siddartha/Qt/6.10.1/gcc_64/include/QtWidgets",
+                "/usr/include/c++/13",
+                "/usr/include/x86_64-linux-gnu/c++/13"
+            ],
+            "defines": [
+                "QT_WIDGETS_LIB",
+                "QT_GUI_LIB",
+                "QT_CORE_LIB"
+            ],
+            "compilerPath": "/usr/bin/g++",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
