@@ -12,7 +12,6 @@
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QColumnView>
-#include <QtWidgets/QFrame>
 #include <QtWidgets/QHeaderView>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QMainWindow>
@@ -31,7 +30,6 @@ public:
     QPushButton *pushButtonPrint;
     QPushButton *pushButtonExit;
     QColumnView *columnView_2;
-    QFrame *line;
     QLabel *label;
     QTableWidget *tableWidget;
 
@@ -57,21 +55,18 @@ public:
         pushButtonExit->setGeometry(QRect(267, 9, 80, 26));
         columnView_2 = new QColumnView(centralwidget);
         columnView_2->setObjectName("columnView_2");
-        columnView_2->setGeometry(QRect(340, 50, 1461, 841));
+        columnView_2->setGeometry(QRect(330, 60, 1231, 391));
         columnView_2->setFrameShape(QFrame::Shape::Box);
-        columnView_2->setFrameShadow(QFrame::Shadow::Sunken);
-        line = new QFrame(centralwidget);
-        line->setObjectName("line");
-        line->setGeometry(QRect(336, 460, 1461, 20));
-        line->setFrameShape(QFrame::Shape::HLine);
-        line->setFrameShadow(QFrame::Shadow::Sunken);
+        columnView_2->setFrameShadow(QFrame::Shadow::Raised);
+        columnView_2->setLineWidth(1);
         label = new QLabel(centralwidget);
         label->setObjectName("label");
-        label->setGeometry(QRect(40, 55, 250, 30));
+        label->setGeometry(QRect(20, 55, 301, 30));
         QFont font;
         font.setPointSize(14);
         font.setBold(true);
         label->setFont(font);
+        label->setFrameShape(QFrame::Shape::Panel);
         label->setScaledContents(false);
         label->setAlignment(Qt::AlignmentFlag::AlignCenter);
         label->setMargin(1);

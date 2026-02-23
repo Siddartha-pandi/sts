@@ -75,38 +75,28 @@
    <widget class="QColumnView" name="columnView_2">
     <property name="geometry">
      <rect>
-      <x>340</x>
-      <y>50</y>
-      <width>1461</width>
-      <height>841</height>
+      <x>330</x>
+      <y>60</y>
+      <width>1231</width>
+      <height>391</height>
      </rect>
     </property>
     <property name="frameShape">
      <enum>QFrame::Shape::Box</enum>
     </property>
     <property name="frameShadow">
-     <enum>QFrame::Shadow::Sunken</enum>
+     <enum>QFrame::Shadow::Raised</enum>
     </property>
-   </widget>
-   <widget class="Line" name="line">
-    <property name="geometry">
-     <rect>
-      <x>336</x>
-      <y>460</y>
-      <width>1461</width>
-      <height>20</height>
-     </rect>
-    </property>
-    <property name="orientation">
-     <enum>Qt::Orientation::Horizontal</enum>
+    <property name="lineWidth">
+     <number>1</number>
     </property>
    </widget>
    <widget class="QLabel" name="label">
     <property name="geometry">
      <rect>
-      <x>40</x>
+      <x>20</x>
       <y>55</y>
-      <width>250</width>
+      <width>301</width>
       <height>30</height>
      </rect>
     </property>
@@ -115,6 +105,9 @@
       <pointsize>14</pointsize>
       <bold>true</bold>
      </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::Panel</enum>
     </property>
     <property name="text">
      <string>Geographical Information</string>

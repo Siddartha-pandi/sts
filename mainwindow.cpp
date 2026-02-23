@@ -232,7 +232,7 @@ void MainWindow::hideLeftPanel()
     ui->label->setVisible(false);
     ui->tableWidget->setVisible(false);
     ui->columnView_2->setVisible(false);
-    ui->line->setVisible(false);
+    //ui->line->setVisible(false);
 }
 
 void MainWindow::showLeftPanel()
@@ -240,7 +240,7 @@ void MainWindow::showLeftPanel()
     ui->label->setVisible(true);
     ui->tableWidget->setVisible(true);
     ui->columnView_2->setVisible(true);
-    ui->line->setVisible(true);
+  //  ui->line->setVisible(true);
     stackedWidget->setVisible(false);
 }
 
